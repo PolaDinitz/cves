@@ -1,0 +1,9 @@
+{
+  "name": "demo-api", "version": "1.0.0", "private": true, "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.20",
+    "minimist": "1.2.0",
+    "node-fetch": "2.6.0",
+    "ffmpeg-static": "5.2.0"
+  }
+}
